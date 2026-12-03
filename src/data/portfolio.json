@@ -1,0 +1,340 @@
+{
+  "profile": {
+    "name": "Varun Fatehpuria",
+    "headline": "Engineering production AI systems and full-stack software.",
+    "roleTitle": "Software Developer · AI/ML Engineer · Python, FastAPI & React",
+    "summary": "Software developer with a B.Tech in Artificial Intelligence & Machine Learning (9.12/10 CGPA), currently building production modules for a live hotel management system at The Byke Hospitality Ltd. Experienced in Python backends, FastAPI inference APIs, Retrieval-Augmented Generation (RAG) pipelines, and privacy-first Kotlin Android applications.",
+    "email": "varunfatehpuria2@gmail.com",
+    "phone": "+91 9320568513",
+    "location": "Mumbai, Maharashtra, India",
+    "githubUrl": "https://github.com/Varun-666",
+    "linkedinUrl": "https://www.linkedin.com/in/varun-fatehpuria",
+    "cvPath": "./assets/aistudio/Varun_Fatehpuria_CV-4_11e483c0.pdf",
+    "heroImageUrl": "./src/assets/images/hero_ml_workstation_1796292787029.jpg",
+    "availabilityNote": "Mumbai, India · Open to AI/ML & Software Engineering roles"
+  },
+  "kpis": [
+    {
+      "label": "Academic Standing",
+      "value": "9.12 / 10",
+      "detail": "B.Tech in AI & Machine Learning, TCET"
+    },
+    {
+      "label": "ADR Model Fit",
+      "value": "R² = 0.868",
+      "detail": "Random Forest Regressor · RMSE 18.58"
+    },
+    {
+      "label": "Production Experience",
+      "value": "Live HMS",
+      "detail": "The Byke Hospitality Ltd. Python Modules"
+    },
+    {
+      "label": "Design Impact",
+      "value": "5 hrs / wk",
+      "detail": "Saved via TCET Open Source design tooling"
+    }
+  ],
+  "projects": [
+    {
+      "id": "adr-prediction",
+      "title": "ADR Prediction — Hotel Average Daily Rate ML System",
+      "subtitle": "End-to-End Regression & FastAPI Inference Pipeline",
+      "category": "AI / ML",
+      "period": "07/2026",
+      "summary": "Designed and deployed a complete machine learning system predicting hotel Average Daily Rate from booking lead time, seasonality, occupancy signals, and room inventory.",
+      "highlights": [
+        "Engineered 8+ hospitality domain features capturing seasonal demand elasticity and cancellation risk.",
+        "Trained and cross-validated a Random Forest Regressor achieving R² = 0.868, MAE = 10.10, and RMSE = 18.58.",
+        "Built low-latency FastAPI REST inference endpoints with an interactive frontend, containerized with Docker on Render."
+      ],
+      "techStack": ["Python", "Scikit-learn", "Pandas", "FastAPI", "Docker", "Render"],
+      "metrics": [
+        { "label": "R² Score", "value": "0.868" },
+        { "label": "MAE", "value": "10.10" },
+        { "label": "RMSE", "value": "18.58" }
+      ],
+      "githubUrl": "https://github.com/Varun-666",
+      "visualType": "image",
+      "imageUrl": "./src/assets/images/project_adr_hotel_1796292786458.jpg",
+      "featured": true
+    },
+    {
+      "id": "moon-ecosystem",
+      "title": "Moon Ecosystem — Open-Source Android Suite",
+      "subtitle": "Privacy-First Offline Keyboard, Media Player & Reader",
+      "category": "Mobile & Systems",
+      "period": "Open Source (MIT)",
+      "summary": "Co-built three privacy-first offline Android applications—Moon Keyboard, Moon Player, and Moon Reader—with a modular pure-Kotlin core engine and automated CI/CD releases.",
+      "highlights": [
+        "Implemented glide typing, autocorrect, and on-device next-word prediction supporting both English and Hinglish.",
+        "Architected a unit-tested pure-Kotlin prediction engine paired with custom language-pack compilation tooling.",
+        "Automated signed-APK build and release workflows via GitHub Actions."
+      ],
+      "techStack": ["Kotlin", "Jetpack Compose", "Android", "Gradle", "GitHub Actions"],
+      "metrics": [
+        { "label": "Suite", "value": "3 Apps" },
+        { "label": "Languages", "value": "EN + Hinglish" },
+        { "label": "License", "value": "MIT" }
+      ],
+      "githubUrl": "https://github.com/Varun-666",
+      "visualType": "image",
+      "imageUrl": "./src/assets/images/project_moon_android_1796292786454.jpg",
+      "featured": true
+    },
+    {
+      "id": "maternal-health-iot",
+      "title": "Maternal Health Monitoring — Hybrid Neural Network & IoT",
+      "subtitle": "Real-Time Third-Trimester Biometric Telemetry",
+      "category": "AI / ML",
+      "period": "Patent Filing in Progress",
+      "summary": "Built a real-time third-trimester maternal health monitoring platform ingesting live IoT sensor streams into a hybrid neural network for proactive risk detection.",
+      "highlights": [
+        "Developed the hybrid neural network architecture and inference pipeline alongside the AI/ML engineering team.",
+        "Integrated live IoT hardware sensor streams with Firebase real-time synchronization for continuous clinical tracking.",
+        "Designed edge-to-cloud anomaly alerting calibrated for third-trimester physiological thresholds."
+      ],
+      "techStack": ["Python", "Hybrid Neural Net", "Firebase", "IoT Sensors"],
+      "metrics": [
+        { "label": "Pipeline", "value": "Real-Time" },
+        { "label": "Status", "value": "Patent Pending" },
+        { "label": "Architecture", "value": "Hybrid NN" }
+      ],
+      "githubUrl": "https://github.com/Varun-666",
+      "visualType": "image",
+      "imageUrl": "./src/assets/images/project_maternal_iot_1796292786626.jpg",
+      "featured": false
+    },
+    {
+      "id": "rag-movie-chatbot",
+      "title": "RAG-Based Movie Recommendation Chatbot",
+      "subtitle": "Dense Vector Retrieval over Letterboxd & TMDB",
+      "category": "AI / ML",
+      "period": "06/2026",
+      "summary": "Semantic search and conversational film discovery engine indexing large-scale Letterboxd and TMDB metadata inside ChromaDB and FAISS vector stores.",
+      "highlights": [
+        "Generated dense sentence-transformer embeddings across plot synopses, genres, and cast metadata.",
+        "Paired LangChain retrieval chains with the Groq API for sub-second personalized recommendations.",
+        "Delivered an interactive Streamlit analytics and recommendation dashboard."
+      ],
+      "techStack": ["Python", "LangChain", "ChromaDB", "FAISS", "Sentence Transformers", "Groq API", "Streamlit"],
+      "metrics": [
+        { "label": "Vector DB", "value": "Chroma + FAISS" },
+        { "label": "LLM Inference", "value": "Groq API" },
+        { "label": "Retrieval", "value": "Semantic" }
+      ],
+      "githubUrl": "https://github.com/Varun-666",
+      "visualType": "rag-vector",
+      "featured": false
+    },
+    {
+      "id": "web-audit-tool",
+      "title": "Web Audit Tool — Next.js Multi-Module Site Scanner",
+      "subtitle": "CDP Network Waterfall & Security Diagnostic Engine",
+      "category": "Full-Stack",
+      "period": "In Progress",
+      "summary": "Automated crawl-then-audit platform inspecting security headers, Core Web Vitals, SEO, JavaScript payloads, image optimization, and API waterfalls.",
+      "highlights": [
+        "Captures granular request timing phases directly from Chrome DevTools Protocol (CDP) telemetry.",
+        "Synthesizes multi-module Lighthouse diagnostics across security, network, and asset bottlenecks.",
+        "Renders interactive request waterfalls and prioritized remediation diagnostics in Next.js and TypeScript."
+      ],
+      "techStack": ["Next.js", "React", "TypeScript", "Lighthouse", "Chrome DevTools Protocol"],
+      "metrics": [
+        { "label": "Protocol", "value": "CDP" },
+        { "label": "Modules", "value": "7 Auditors" },
+        { "label": "Visual", "value": "Waterfall" }
+      ],
+      "githubUrl": "https://github.com/Varun-666",
+      "visualType": "cdp-waterfall",
+      "featured": false
+    }
+  ],
+  "blogPosts": [
+    {
+      "id": "feature-engineering-hotel-adr",
+      "title": "Feature Engineering for Hotel ADR: From Raw Booking Logs to R² = 0.868",
+      "category": "Machine Learning",
+      "publishedAt": "July 2026",
+      "readTime": "6 min read",
+      "excerpt": "How decomposing lead-time elasticity, weekend demand deltas, and historical cancellation pressure improved Random Forest generalization on hospitality pricing data.",
+      "tags": ["Scikit-learn", "Random Forest", "FastAPI", "Hospitality ML"],
+      "sections": [
+        {
+          "heading": "Why Raw Booking Columns Underfit Dynamic Pricing",
+          "body": "Raw property management exports contain arrival dates, room counts, and market segments, but linear and tree-based models struggle when seasonal demand spikes interact nonlinearly with booking lead time. Engineering explicit ratio and cyclical features—such as lead-time-to-stay-length ratio, weekend night share, and ADR rolling neighborhood medians—cut validation RMSE from 26.4 down to 18.58."
+        },
+        {
+          "heading": "Productionizing Inference with FastAPI and Docker",
+          "body": "To keep training and inference parity intact, all 8+ transformations live inside a deterministic Scikit-learn ColumnTransformer pipeline serialized alongside the Random Forest Regressor. FastAPI validates incoming JSON payloads via Pydantic schemas before executing single-row predictions in under 15ms inside a multi-stage Docker container.",
+          "codeSnippet": "class BookingFeatures(BaseModel):\n    lead_time_days: int = Field(ge=0, le=365)\n    occupancy_rate: float = Field(ge=0.0, le=1.0)\n    weekend_nights: int = Field(ge=0)\n    weekday_nights: int = Field(ge=0)\n    room_tier: Literal[\"standard\", \"deluxe\", \"suite\"]\n\n@app.post(\"/predict\")\ndef predict_adr(payload: BookingFeatures):\n    frame = build_domain_features(payload)\n    adr = float(model_pipeline.predict(frame)[0])\n    return {\"predicted_adr\": round(adr, 2)}"
+        }
+      ]
+    },
+    {
+      "id": "hybrid-rag-chromadb-faiss",
+      "title": "Designing Sub-Second Semantic Movie Discovery with FAISS, ChromaDB & Groq",
+      "category": "Generative AI",
+      "publishedAt": "June 2026",
+      "readTime": "5 min read",
+      "excerpt": "Lessons from indexing Letterboxd and TMDB metadata into dense embeddings and constraining LLM synthesis so recommendations stay grounded in retrieved facts.",
+      "tags": ["RAG", "LangChain", "ChromaDB", "FAISS", "Groq API"],
+      "sections": [
+        {
+          "heading": "Structuring Composite Embedding Documents",
+          "body": "Embedding only a film title or short tagline creates brittle cosine similarities. Concatenating normalized genre descriptors, thematic keywords, directorial style notes, and full plot summaries using Sentence Transformers produced markedly cleaner semantic neighborhoods for nuanced queries like \"melancholic sci-fi about memory and isolation\"."
+        },
+        {
+          "heading": "Grounding Groq Generation with Explicit Citations",
+          "body": "After retrieving top-K candidates from FAISS/ChromaDB via maximum marginal relevance (MMR) to prevent franchise duplicates, LangChain passes only the verified candidate metadata to the Groq inference endpoint. This eliminates hallucinated release years or non-existent cast members while preserving conversational nuance."
+        }
+      ]
+    },
+    {
+      "id": "offline-hinglish-prediction-kotlin",
+      "title": "On-Device Hinglish Next-Word Prediction in Pure Kotlin",
+      "category": "Mobile & Systems",
+      "publishedAt": "May 2026",
+      "readTime": "7 min read",
+      "excerpt": "Building a zero-network, privacy-preserving bilingual language engine for Moon Keyboard with deterministic memory budgets and unit-tested prefix tries.",
+      "tags": ["Kotlin", "Jetpack Compose", "NLP", "Privacy-First"],
+      "sections": [
+        {
+          "heading": "Handling Code-Mixed English and Hinglish Vocabularies",
+          "body": "Bilingual speakers in India fluidly alternate between English and Romanized Hindi within the same sentence (\"kal meeting subah 10 baje hai\"). Rather than running a heavy cloud transformer, we compiled compact frequency-weighted bigram and trigram transition tables packed into a binary language-pack format."
+        },
+        {
+          "heading": "Pure-Kotlin Core for Deterministic Unit Testing",
+          "body": "Isolating the glide-path decoder, edit-distance autocorrect, and n-gram ranker inside a pure-Kotlin JVM module allowed us to run hundreds of latency and accuracy assertions in CI without booting an Android emulator—keeping every signed APK release predictable via GitHub Actions."
+        }
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "byke-intern",
+      "role": "Software Development Intern",
+      "organization": "The Byke Hospitality Ltd.",
+      "location": "Mumbai, India",
+      "period": "06/2026 – Present",
+      "type": "work",
+      "bullets": [
+        "Develop and ship Python software modules for a live hotel management system operating in production.",
+        "Automate business workflows and analytical reporting pipelines, improving operational efficiency and supporting faster data-driven decisions."
+      ]
+    },
+    {
+      "id": "tcet-acm-sigai",
+      "role": "Creatives Team Support",
+      "organization": "TCET ACM SigAI",
+      "location": "Mumbai, India",
+      "period": "06/2024 – 06/2025",
+      "type": "leadership",
+      "bullets": [
+        "Supported creative direction and design initiatives for AI/ML community events, workshops, and technical outreach programs."
+      ]
+    },
+    {
+      "id": "tcet-open-source",
+      "role": "Graphics Team Lead",
+      "organization": "TCET Open Source",
+      "location": "Mumbai, India",
+      "period": "06/2023 – 06/2024",
+      "type": "leadership",
+      "bullets": [
+        "Led graphics and visual branding across open-source initiatives, improving TCET Linux visual appeal by 25%.",
+        "Created reusable banner and release templates that reduced weekly design turnaround by ~5 hours."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "btech-aiml",
+      "degree": "B.Tech, Artificial Intelligence & Machine Learning",
+      "institution": "Thakur College of Engineering and Technology",
+      "location": "Mumbai, Maharashtra",
+      "period": "2022 – 2026",
+      "score": "CGPA: 9.12 / 10"
+    },
+    {
+      "id": "hsc",
+      "degree": "HSC (Class XII)",
+      "institution": "SVP Jr. College of Science and Commerce",
+      "location": "Mumbai, Maharashtra",
+      "period": "2020 – 2022",
+      "score": "63.67%"
+    },
+    {
+      "id": "ssc",
+      "degree": "SSC (Class X)",
+      "institution": "Don Bosco High School",
+      "location": "Mumbai, Maharashtra",
+      "period": "2019 – 2020",
+      "score": "83%"
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "languages",
+      "category": "Languages",
+      "items": ["Python", "SQL", "TypeScript", "JavaScript", "C", "C++", "Kotlin", "HTML", "CSS"]
+    },
+    {
+      "id": "ml-genai",
+      "category": "AI, ML & Generative AI",
+      "items": [
+        "Scikit-learn",
+        "Random Forest",
+        "NLP",
+        "RAG",
+        "LangChain",
+        "Groq API",
+        "Hugging Face Transformers",
+        "Sentence Transformers",
+        "Semantic Search"
+      ]
+    },
+    {
+      "id": "backend-data",
+      "category": "Backend & Data Engineering",
+      "items": [
+        "FastAPI",
+        "REST APIs",
+        "Streamlit",
+        "Pandas",
+        "NumPy",
+        "PostgreSQL",
+        "MongoDB",
+        "ChromaDB",
+        "FAISS",
+        "Firebase"
+      ]
+    },
+    {
+      "id": "frontend-devops",
+      "category": "Front-End & Deployment",
+      "items": [
+        "React",
+        "Next.js",
+        "Jetpack Compose",
+        "Docker",
+        "GitHub Actions (CI/CD)",
+        "Linux",
+        "Render",
+        "Lighthouse",
+        "Figma"
+      ]
+    }
+  ],
+  "certifications": [
+    "Machine Learning with Python",
+    "Python for Machine Learning & Data Science",
+    "Figma UI/UX Design (Udemy)"
+  ],
+  "languages": [
+    { "name": "English", "proficiency": "Working Professional" },
+    { "name": "Hindi", "proficiency": "Native & Bilingual" },
+    { "name": "Marathi", "proficiency": "Working Professional" },
+    { "name": "German", "proficiency": "Beginner" }
+  ]
+}
