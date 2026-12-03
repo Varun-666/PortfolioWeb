@@ -18,6 +18,14 @@ describe('Portfolio Application Integration', () => {
       'href',
       portfolioJson.profile.cvPath
     );
+    expect(screen.getByRole('link', { name: /Co-Founder & Core Developer/i })).toHaveAttribute(
+      'href',
+      'https://github.com/Moon-Ecosystem'
+    );
+    expect(screen.getByRole('link', { name: /Member & Former Graphics Team Lead/i })).toHaveAttribute(
+      'href',
+      'https://github.com/tcet-opensource'
+    );
   });
 
   it('does not expose any public content-editing controls to visitors', () => {

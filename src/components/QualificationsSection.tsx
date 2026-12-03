@@ -1,3 +1,4 @@
+import { ArrowUpRight, Github } from 'lucide-react';
 import { usePortfolio } from '../context/PortfolioContext';
 
 export function QualificationsSection() {
@@ -9,7 +10,7 @@ export function QualificationsSection() {
         <div>
           <p className="font-mono text-xs text-cyan-400">04. Qualifications & Stack</p>
           <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-slate-50 sm:text-4xl">
-            Experience, Education & Technical Matrix
+            Experience, Organizations & Technical Matrix
           </h2>
         </div>
 
@@ -31,7 +32,19 @@ export function QualificationsSection() {
                       </span>
                     </div>
                     <p className="mt-1 text-xs font-medium text-slate-400">
-                      {exp.organization} · {exp.location}
+                      {exp.url ? (
+                        <a
+                          href={exp.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-slate-300 underline decoration-slate-600 underline-offset-4 transition-colors hover:text-cyan-300 hover:decoration-cyan-400"
+                        >
+                          {exp.organization}
+                        </a>
+                      ) : (
+                        exp.organization
+                      )}{' '}
+                      · {exp.location}
                     </p>
                     <ul className="mt-3 space-y-2 text-sm text-slate-300">
                       {exp.bullets.map((bullet) => (
@@ -72,6 +85,45 @@ export function QualificationsSection() {
           </div>
 
           <div className="space-y-10 lg:col-span-6">
+            <div>
+              <h3 className="font-display text-lg font-semibold text-slate-100">
+                Open-Source Organizations
+              </h3>
+              <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                {data.organizations.map((org) => (
+                  <a
+                    key={org.id}
+                    href={org.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex flex-col justify-between rounded-xl border border-slate-800/90 bg-[#0D121D] p-5 transition-colors duration-150 hover:border-cyan-400/50 focus-visible:outline-2 focus-visible:outline-cyan-400"
+                  >
+                    <div>
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-mono text-xs font-semibold text-cyan-400">
+                          {org.role}
+                        </span>
+                        <ArrowUpRight
+                          className="h-4 w-4 shrink-0 text-slate-400 transition-colors group-hover:text-cyan-300"
+                          aria-hidden="true"
+                        />
+                      </div>
+                      <h4 className="mt-2 font-display text-base font-bold text-slate-50">
+                        {org.name}
+                      </h4>
+                      <p className="mt-2 text-xs leading-relaxed text-slate-400">
+                        {org.description}
+                      </p>
+                    </div>
+                    <div className="mt-4 flex items-center gap-1.5 border-t border-slate-800/80 pt-3 font-mono text-xs text-slate-300 group-hover:text-cyan-300">
+                      <Github className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                      <span className="truncate">{org.url.replace('https://', '')}</span>
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </div>
+
             <div>
               <h3 className="font-display text-lg font-semibold text-slate-100">
                 Technical Skill Matrix

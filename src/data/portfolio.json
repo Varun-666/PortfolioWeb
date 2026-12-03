@@ -77,7 +77,7 @@
         { "label": "Languages", "value": "EN + Hinglish" },
         { "label": "License", "value": "MIT" }
       ],
-      "githubUrl": "https://github.com/Varun-666",
+      "githubUrl": "https://github.com/Moon-Ecosystem",
       "visualType": "image",
       "imageUrl": "./src/assets/images/project_moon_android_1796292786454.jpg",
       "featured": true
@@ -238,6 +238,7 @@
       "id": "tcet-open-source",
       "role": "Graphics Team Lead",
       "organization": "TCET Open Source",
+      "url": "https://github.com/tcet-opensource",
       "location": "Mumbai, India",
       "period": "06/2023 – 06/2024",
       "type": "leadership",
@@ -245,6 +246,22 @@
         "Led graphics and visual branding across open-source initiatives, improving TCET Linux visual appeal by 25%.",
         "Created reusable banner and release templates that reduced weekly design turnaround by ~5 hours."
       ]
+    }
+  ],
+  "organizations": [
+    {
+      "id": "moon-ecosystem-org",
+      "name": "Moon Ecosystem",
+      "role": "Co-Founder & Core Developer",
+      "description": "Open-source organization behind privacy-first, offline Android applications including Moon Keyboard, Moon Player, and Moon Reader.",
+      "url": "https://github.com/Moon-Ecosystem"
+    },
+    {
+      "id": "tcet-opensource-org",
+      "name": "TCET Open Source",
+      "role": "Member & Former Graphics Team Lead",
+      "description": "Student-led open-source engineering collective maintaining TCET Linux, developer tooling, and community software projects.",
+      "url": "https://github.com/tcet-opensource"
     }
   ],
   "education": [

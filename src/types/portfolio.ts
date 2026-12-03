@@ -43,10 +43,19 @@ export interface ExperienceItem {
   id: string;
   role: string;
   organization: string;
+  url?: string;
   location: string;
   period: string;
   type: 'work' | 'leadership';
   bullets: string[];
+}
+
+export interface OrganizationItem {
+  id: string;
+  name: string;
+  role: string;
+  description: string;
+  url: string;
 }
 
 export interface EducationItem {
@@ -89,6 +98,7 @@ export interface PortfolioData {
   projects: ProjectItem[];
   blogPosts: BlogPost[];
   experiences: ExperienceItem[];
+  organizations: OrganizationItem[];
   education: EducationItem[];
   skillGroups: SkillGroup[];
   certifications: string[];
